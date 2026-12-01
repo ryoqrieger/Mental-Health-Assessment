@@ -1,0 +1,3 @@
+Feature_Method,Model,Accuracy,Precision_Weighted,Recall_Weighted,F1_Weighted,F1_Macro,Precision_Macro,Recall_Macro,Balanced_Accuracy,MCC,AUC_Macro_OvR,F1_Stable,F1_Challenged,F1_Critical,F1_Macro_Std,Accuracy_Std,N_Seeds
+mi,ANN,0.9002,0.9069,0.9002,0.9015,0.8569,0.8335,0.8915,0.8915,0.8192,0.9794,0.7498,0.9091,0.9118,0.0124,0.0067,5
+mi,CNN,0.9037,0.9106,0.9037,0.9051,0.8734,0.8405,0.9252,0.9252,0.8244,0.9829,0.7991,0.9137,0.9073,0.0127,0.0074,5
