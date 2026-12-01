@@ -1,0 +1,9 @@
+Feature_Method,Tuned_On,Model,Best_Params,Candidates,CV_F1_Macro,Fresh_CV_F1_Macro,Test_Accuracy,Test_F1_Macro,Test_Balanced_Accuracy,Test_MCC,Test_AUC_Macro_OvR,Test_F1_Stable,Test_F1_Challenged,Test_F1_Critical,Search_Seconds
+rfe,rfe,LR,"{'C': 2.5378155082656657, 'max_iter': 1562}",30,0.8562,0.8481,0.9012,0.8685,0.9348,0.8236,0.9822,0.7857,0.9095,0.9103,2.1
+rfe,rfe,DT,"{'max_depth': 7, 'min_samples_split': 3, 'min_samples_leaf': 5, 'criterion': 'gini'}",30,0.8234,0.8024,0.8346,0.7737,0.8008,0.6923,0.9163,0.6275,0.8547,0.8389,1.4
+rfe,rfe,RF,"{'n_estimators': 467, 'max_depth': 23, 'min_samples_split': 3, 'max_features': 'sqrt'}",30,0.8782,0.8795,0.916,0.8794,0.9001,0.8432,0.9879,0.7917,0.9261,0.9205,36.5
+rfe,rfe,KNN,"{'n_neighbors': 6, 'weights': 'distance', 'metric': 'manhattan'}",30,0.8546,0.8543,0.9062,0.872,0.9369,0.8311,0.9758,0.7857,0.9148,0.9156,2.2
+rfe,rfe,SVM,"{'C': 25.422964617797017, 'gamma': 0.004862555154731391, 'kernel': 'linear'}",30,0.8614,0.8411,0.8988,0.8604,0.9189,0.8175,0.9808,0.7636,0.9079,0.9097,8.8
+rfe,rfe,GB,"{'n_estimators': 134, 'max_depth': 4, 'learning_rate': 0.07719822792118398}",30,0.8624,0.8594,0.9062,0.8659,0.8646,0.8228,0.9815,0.7727,0.9185,0.9067,100.4
+rfe,rfe,XGB,"{'n_estimators': 178, 'max_depth': 8, 'learning_rate': 0.15639513221208545, 'subsample': 0.7323056495136293, 'colsample_bytree': 0.7149892131368328}",30,0.874,0.8708,0.9185,0.8831,0.8878,0.8466,0.984,0.8,0.9287,0.9205,28.7
+rfe,rfe,LGBM,"{'n_estimators': 266, 'num_leaves': 41, 'learning_rate': 0.02016358268798725, 'min_child_samples': 19}",30,0.8724,0.8647,0.9111,0.8758,0.8964,0.834,0.9861,0.7917,0.9217,0.9139,38.8

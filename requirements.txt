@@ -8,6 +8,7 @@ scikit-learn
 imbalanced-learn
 xgboost
 lightgbm
+optuna
 scikit-optimize
 
 # ── Deep learning ──────────────

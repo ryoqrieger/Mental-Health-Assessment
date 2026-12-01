@@ -1,0 +1,11 @@
+Feature_Method,Tuned_On,Model,Strategy,Fresh_CV_F1_Macro,Test_F1_Macro,Default_Fresh_CV_F1_Macro,Best_Params
+rfe,rfe,RF,randomized,0.8889,0.8939,0.8758,"{'n_estimators': 200, 'min_samples_split': 5, 'max_features': 'sqrt', 'max_depth': 20}"
+mi,mi,RF,bayes,0.8806,0.8871,0.8752,"{'n_estimators': 437, 'max_depth': 19, 'min_samples_split': 5, 'max_features': 'sqrt'}"
+mi,mi,XGB,randomized,0.8796,0.9066,0.8681,"{'subsample': 0.8, 'n_estimators': 50, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.8}"
+rfe,rfe,RF,bayes,0.8795,0.8794,0.8758,"{'n_estimators': 467, 'max_depth': 23, 'min_samples_split': 3, 'max_features': 'sqrt'}"
+mi,mi,RF,randomized,0.8792,0.8836,0.8752,"{'n_estimators': 500, 'min_samples_split': 5, 'max_features': 'sqrt', 'max_depth': None}"
+etc,etc,RF,bayes,0.8784,0.8784,0.8679,"{'n_estimators': 414, 'max_depth': 12, 'min_samples_split': 2, 'max_features': 'sqrt'}"
+mi,mi,GB,grid,0.8775,0.8852,0.8775,"{'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}"
+etc,etc,RF,randomized,0.8772,0.8932,0.8679,"{'n_estimators': 300, 'min_samples_split': 2, 'max_features': 'sqrt', 'max_depth': None}"
+mi,mi,GB,bayes,0.8771,0.8905,0.8775,"{'n_estimators': 286, 'max_depth': 3, 'learning_rate': 0.017186527664601194}"
+rfe,rfe,RF,grid,0.8763,0.8684,0.8758,"{'max_depth': 10, 'max_features': 'sqrt', 'n_estimators': 300}"

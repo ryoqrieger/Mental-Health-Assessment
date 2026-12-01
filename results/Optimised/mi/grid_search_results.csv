@@ -1,0 +1,9 @@
+Feature_Method,Tuned_On,Model,Best_Params,Candidates,CV_F1_Macro,Fresh_CV_F1_Macro,Test_Accuracy,Test_F1_Macro,Test_Balanced_Accuracy,Test_MCC,Test_AUC_Macro_OvR,Test_F1_Stable,Test_F1_Challenged,Test_F1_Critical,Search_Seconds
+mi,mi,LR,"{'C': 0.1, 'solver': 'saga'}",6,0.8674,0.8619,0.9086,0.874,0.9406,0.8376,0.9822,0.7857,0.9161,0.9201,0.6
+mi,mi,DT,"{'criterion': 'gini', 'max_depth': 15, 'min_samples_split': 5}",18,0.8154,0.8119,0.8444,0.7917,0.8203,0.7102,0.8754,0.6667,0.8639,0.8446,0.8
+mi,mi,RF,"{'max_depth': 10, 'max_features': 'sqrt', 'n_estimators': 200}",18,0.8784,0.8759,0.9086,0.876,0.882,0.8287,0.9854,0.8,0.9194,0.9085,14.8
+mi,mi,KNN,"{'n_neighbors': 7, 'weights': 'distance'}",8,0.8479,0.8448,0.9012,0.8649,0.9355,0.8248,0.9737,0.7719,0.9091,0.9137,0.6
+mi,mi,SVM,"{'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}",12,0.8678,0.854,0.9012,0.86,0.8899,0.8166,0.9772,0.76,0.9127,0.9073,6.3
+mi,mi,GB,"{'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}",12,0.8659,0.8775,0.9111,0.8852,0.8964,0.8334,0.9836,0.8261,0.9217,0.9079,30.5
+mi,mi,XGB,"{'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 200}",18,0.8786,0.8689,0.9086,0.8858,0.9087,0.8299,0.9819,0.8333,0.919,0.9049,17.8
+mi,mi,LGBM,"{'learning_rate': 0.05, 'n_estimators': 100, 'num_leaves': 31}",12,0.8768,0.8713,0.9086,0.8811,0.9087,0.8302,0.9829,0.8163,0.919,0.9079,10.6
