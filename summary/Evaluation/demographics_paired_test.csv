@@ -1,0 +1,2 @@
+Comparison,Mean_A,Mean_B,Mean_Difference_A_minus_B,Folds_A_better,Folds_B_better,Folds_tied,Wilcoxon_p,Corrected_t,Corrected_t_p
+"A − B (CV macro F1, 25 folds)",0.8682,0.87,-0.0018,12,13,0,0.731,-0.184,0.8559

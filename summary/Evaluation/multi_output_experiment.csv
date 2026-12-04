@@ -1,0 +1,5 @@
+Feature_Set,Evaluation,F1_Macro_Status_Single_Output,F1_Macro_Status_Derived_Multi_Output,F1_Macro_Stress_Level,F1_Macro_Anxiety_Level,F1_Macro_Depression_Level,Exact_Match_Ratio,Hamming_Loss
+15 items (RFE set),"CV (25 folds, training students)",0.8743,0.8834,0.6647,0.9086,0.8681,0.714,0.1095
+15 items (RFE set),Held-out test,0.8433,0.8688,0.6302,0.8817,0.8439,0.6642,0.1251
+All 26 items,"CV (25 folds, training students)",0.8803,0.9074,0.7991,0.9333,0.907,0.8157,0.0659
+All 26 items,Held-out test,0.8498,0.9246,0.8221,0.915,0.9242,0.8272,0.0609

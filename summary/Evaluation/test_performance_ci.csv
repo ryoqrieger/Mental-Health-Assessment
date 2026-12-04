@@ -1,0 +1,12 @@
+Item,Value,CI95_Low,CI95_High,Metric
+Stable,0.9932,0.9859,0.998,AUC (one-vs-rest)
+Challenged,0.9795,0.9678,0.9884,AUC (one-vs-rest)
+Critical,0.9891,0.9811,0.995,AUC (one-vs-rest)
+Macro average,0.9873,0.9801,0.9926,AUC (one-vs-rest)
+Macro F1,0.8939,0.8443,0.9337,Test metric
+Accuracy,0.9259,0.8988,0.9506,Test metric
+Balanced accuracy,0.9218,0.8727,0.9582,Test metric
+MCC,0.8626,0.8112,0.9085,Test metric
+F1 Stable,0.8163,0.6842,0.92,Test metric
+F1 Challenged,0.9342,0.9074,0.9571,Test metric
+F1 Critical,0.9311,0.897,0.9582,Test metric
