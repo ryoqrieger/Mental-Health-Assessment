@@ -1,0 +1,4 @@
+Class,row_id,Mean_Pairwise_Jaccard_Top5,Min_Pairwise_Jaccard_Top5,LIME_Top5_Items,LIME_Top5_Selection_Frequency,SHAP_Top5_Items,LIME_SHAP_Top5_Overlap
+Stable,1819,0.658,0.429,"PSS2, GAD3, GAD4, GAD5, GAD6","1.0, 1.0, 1.0, 0.7, 0.6","GAD1, GAD4, PHQ2, GAD7, GAD5",2
+Challenged,1360,0.721,0.429,"PSS2, PSS4, PSS10, PSS1, PHQ7","1.0, 1.0, 1.0, 0.9, 0.5","GAD7, GAD1, PHQ2, GAD4, GAD5",0
+Critical,1727,0.815,0.667,"GAD1, GAD4, GAD5, PHQ2, PHQ6","1.0, 1.0, 1.0, 1.0, 0.5","GAD1, GAD4, PHQ2, GAD7, GAD5",4

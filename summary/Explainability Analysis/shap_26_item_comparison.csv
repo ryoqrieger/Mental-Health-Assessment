@@ -1,0 +1,27 @@
+Item,Item_Name,Selected_In_15,Mean_Abs_SHAP_Global_26,Rank_26
+GAD4,Easily Irritated,True,0.056379,1
+GAD1,Feeling Anxious,True,0.049761,2
+GAD7,Feeling Afraid,True,0.044825,3
+PHQ2,Feeling Down,True,0.044717,4
+GAD5,Excessive Worry,True,0.041034,5
+PHQ6,Low Self-Worth,True,0.032622,6
+GAD6,Restlessness,True,0.032356,7
+GAD3,Trouble Relaxing,True,0.020963,8
+PHQ7,Poor Concentration,True,0.020829,9
+PHQ4,Low Energy,True,0.01908,10
+PSS2,Lost Control,True,0.01707,11
+PSS10,Mounting Difficulties,True,0.016949,12
+PSS4,Cannot Cope,True,0.015043,13
+PHQ3,Sleep Problems,True,0.014533,14
+PHQ5,Appetite Change,False,0.013102,15
+PSS3,Academic Nervousness,False,0.011941,16
+GAD2,Uncontrollable Worry,False,0.010328,17
+PHQ9,Self-Harm Thoughts,False,0.010312,18
+PSS1,Academic Upset,True,0.010086,19
+PHQ8,Psychomotor Change,False,0.00967,20
+PSS9,Grade Anger,False,0.006975,21
+PSS6,Going Well †,False,0.005464,22
+PSS8,Top Performance †,False,0.004344,23
+PSS5,Handling Confidence †,False,0.004278,24
+PHQ1,Low Interest,False,0.003936,25
+PSS7,Irritation Control †,False,0.002966,26

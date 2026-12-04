@@ -1,0 +1,4 @@
+Class,Test_Index,row_id,Predicted_Probability,P_Stable,P_Challenged,P_Critical,PSS1,PSS2,PSS4,PSS10,GAD1,GAD3,GAD4,GAD5,GAD6,GAD7,PHQ2,PHQ3,PHQ4,PHQ6,PHQ7
+Stable,381,1819,0.803,0.803,0.197,0.0,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Challenged,292,1360,0.925,0.0,0.925,0.075,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Critical,106,1727,0.971,0.0,0.028,0.971,2,2,3,3,3,2,3,3,2,3,3,2,3,3,2
