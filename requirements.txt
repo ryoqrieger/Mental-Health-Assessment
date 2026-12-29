@@ -1,0 +1,32 @@
+# Core data science
+numpy==2.5.4
+pandas==3.1.1
+scipy
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+
+# Gradient boosting and tuning
+xgboost==3.4.1
+lightgbm==4.7.0
+optuna==5.1.0
+
+# Deep learning and transformers
+torch==2.15.0
+transformers==5.22.2
+tokenizers
+sentencepiece
+
+# Explainability
+shap==0.54.1
+lime==0.2.0.1
+
+# Plotting
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Utilities and notebook support
+joblib
+tqdm
+jupyter
+ipykernel
+ipywidgets
