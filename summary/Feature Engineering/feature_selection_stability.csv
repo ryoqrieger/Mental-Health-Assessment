@@ -1,0 +1,9 @@
+Method,Method_Name,Resamples,Mean_Pairwise_Jaccard,Mean_Jaccard_To_Main_Selection,Items_In_Every_Resample,Items_In_90pct_Or_More,Resamples_Identical_To_Main_Selection
+RFE,Recursive Feature Elimination (Random Forest),25,0.87,0.908,10,13,11
+SKB,ANOVA F-test (SelectKBest),25,0.893,0.93,12,13,11
+FSCS,Chi-squared test,25,0.874,0.923,10,13,14
+ETC,Extra Trees importance,25,0.898,0.94,11,13,13
+PC,Pearson correlation,25,0.893,0.93,12,13,11
+MI,Mutual information (classification),25,0.873,0.906,10,11,8
+MIR,Mutual information (regression),25,0.835,0.887,10,11,6
+VT,Highest variance,25,0.853,0.851,10,11,2

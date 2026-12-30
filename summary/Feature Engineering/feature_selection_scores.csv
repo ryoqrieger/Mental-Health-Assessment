@@ -1,0 +1,209 @@
+Method,Method_Name,Item,Item_Name,Score,Rank,Selected
+RFE,Recursive Feature Elimination (Random Forest),PSS1,Academic Upset,10.0,17,False
+RFE,Recursive Feature Elimination (Random Forest),PSS2,Lost Control,12.0,1,True
+RFE,Recursive Feature Elimination (Random Forest),PSS3,Academic Nervousness,12.0,2,True
+RFE,Recursive Feature Elimination (Random Forest),PSS4,Cannot Cope,9.0,18,False
+RFE,Recursive Feature Elimination (Random Forest),PSS5,Handling Confidence,4.0,23,False
+RFE,Recursive Feature Elimination (Random Forest),PSS6,Going Well,8.0,19,False
+RFE,Recursive Feature Elimination (Random Forest),PSS7,Irritation Control,2.0,25,False
+RFE,Recursive Feature Elimination (Random Forest),PSS8,Top Performance,3.0,24,False
+RFE,Recursive Feature Elimination (Random Forest),PSS9,Grade Anger,6.0,21,False
+RFE,Recursive Feature Elimination (Random Forest),PSS10,Mounting Difficulties,12.0,3,True
+RFE,Recursive Feature Elimination (Random Forest),GAD1,Feeling Anxious,12.0,4,True
+RFE,Recursive Feature Elimination (Random Forest),GAD2,Uncontrollable Worry,12.0,5,True
+RFE,Recursive Feature Elimination (Random Forest),GAD3,Trouble Relaxing,12.0,6,True
+RFE,Recursive Feature Elimination (Random Forest),GAD4,Easily Irritated,12.0,7,True
+RFE,Recursive Feature Elimination (Random Forest),GAD5,Excessive Worry,12.0,8,True
+RFE,Recursive Feature Elimination (Random Forest),GAD6,Restlessness,12.0,9,True
+RFE,Recursive Feature Elimination (Random Forest),GAD7,Feeling Afraid,12.0,10,True
+RFE,Recursive Feature Elimination (Random Forest),PHQ1,Low Interest,1.0,26,False
+RFE,Recursive Feature Elimination (Random Forest),PHQ2,Feeling Down,12.0,11,True
+RFE,Recursive Feature Elimination (Random Forest),PHQ3,Sleep Problems,12.0,12,True
+RFE,Recursive Feature Elimination (Random Forest),PHQ4,Low Energy,12.0,13,True
+RFE,Recursive Feature Elimination (Random Forest),PHQ5,Appetite Change,11.0,16,False
+RFE,Recursive Feature Elimination (Random Forest),PHQ6,Low Self-Worth,12.0,14,True
+RFE,Recursive Feature Elimination (Random Forest),PHQ7,Poor Concentration,12.0,15,True
+RFE,Recursive Feature Elimination (Random Forest),PHQ8,Psychomotor Change,7.0,20,False
+RFE,Recursive Feature Elimination (Random Forest),PHQ9,Self-Harm Thoughts,5.0,22,False
+SKB,ANOVA F-test (SelectKBest),PSS1,Academic Upset,1432.543804402334,19,False
+SKB,ANOVA F-test (SelectKBest),PSS2,Lost Control,1780.8507269113031,14,True
+SKB,ANOVA F-test (SelectKBest),PSS3,Academic Nervousness,1933.3284863749802,11,True
+SKB,ANOVA F-test (SelectKBest),PSS4,Cannot Cope,1466.3893599990884,17,False
+SKB,ANOVA F-test (SelectKBest),PSS5,Handling Confidence,30.864046847904408,25,False
+SKB,ANOVA F-test (SelectKBest),PSS6,Going Well,57.24335470383514,24,False
+SKB,ANOVA F-test (SelectKBest),PSS7,Irritation Control,23.869109064992823,26,False
+SKB,ANOVA F-test (SelectKBest),PSS8,Top Performance,66.520554038629,23,False
+SKB,ANOVA F-test (SelectKBest),PSS9,Grade Anger,1302.1228647101616,20,False
+SKB,ANOVA F-test (SelectKBest),PSS10,Mounting Difficulties,1810.504582542691,13,True
+SKB,ANOVA F-test (SelectKBest),GAD1,Feeling Anxious,3799.725650566998,2,True
+SKB,ANOVA F-test (SelectKBest),GAD2,Uncontrollable Worry,1705.5706371469596,15,True
+SKB,ANOVA F-test (SelectKBest),GAD3,Trouble Relaxing,2226.1161529469837,10,True
+SKB,ANOVA F-test (SelectKBest),GAD4,Easily Irritated,3847.635403360956,1,True
+SKB,ANOVA F-test (SelectKBest),GAD5,Excessive Worry,3682.443247380358,3,True
+SKB,ANOVA F-test (SelectKBest),GAD6,Restlessness,2769.607595514625,7,True
+SKB,ANOVA F-test (SelectKBest),GAD7,Feeling Afraid,3138.7666021678883,6,True
+SKB,ANOVA F-test (SelectKBest),PHQ1,Low Interest,287.700350797641,22,False
+SKB,ANOVA F-test (SelectKBest),PHQ2,Feeling Down,3407.3477862204622,4,True
+SKB,ANOVA F-test (SelectKBest),PHQ3,Sleep Problems,1922.1567136254596,12,True
+SKB,ANOVA F-test (SelectKBest),PHQ4,Low Energy,2499.6355922125244,8,True
+SKB,ANOVA F-test (SelectKBest),PHQ5,Appetite Change,1486.4767430834863,16,False
+SKB,ANOVA F-test (SelectKBest),PHQ6,Low Self-Worth,3178.232077748817,5,True
+SKB,ANOVA F-test (SelectKBest),PHQ7,Poor Concentration,2238.174971828102,9,True
+SKB,ANOVA F-test (SelectKBest),PHQ8,Psychomotor Change,1460.405516102195,18,False
+SKB,ANOVA F-test (SelectKBest),PHQ9,Self-Harm Thoughts,947.5512158160006,21,False
+FSCS,Chi-squared test,PSS1,Academic Upset,1211.650181488112,20,False
+FSCS,Chi-squared test,PSS2,Lost Control,1409.9689400387742,16,False
+FSCS,Chi-squared test,PSS3,Academic Nervousness,1315.4556162925885,19,False
+FSCS,Chi-squared test,PSS4,Cannot Cope,1318.4483971667626,18,False
+FSCS,Chi-squared test,PSS5,Handling Confidence,46.84010775263796,25,False
+FSCS,Chi-squared test,PSS6,Going Well,67.83493862978372,24,False
+FSCS,Chi-squared test,PSS7,Irritation Control,28.06412065474457,26,False
+FSCS,Chi-squared test,PSS8,Top Performance,78.67362402442089,23,False
+FSCS,Chi-squared test,PSS9,Grade Anger,1161.3573344229867,21,False
+FSCS,Chi-squared test,PSS10,Mounting Difficulties,1386.9569636218005,17,False
+FSCS,Chi-squared test,GAD1,Feeling Anxious,1898.814930035238,5,True
+FSCS,Chi-squared test,GAD2,Uncontrollable Worry,1525.2179356764464,13,True
+FSCS,Chi-squared test,GAD3,Trouble Relaxing,1611.4470821969226,10,True
+FSCS,Chi-squared test,GAD4,Easily Irritated,1958.3853094733718,3,True
+FSCS,Chi-squared test,GAD5,Excessive Worry,1866.6894123314953,6,True
+FSCS,Chi-squared test,GAD6,Restlessness,1781.180667166244,7,True
+FSCS,Chi-squared test,GAD7,Feeling Afraid,2068.3848427468465,1,True
+FSCS,Chi-squared test,PHQ1,Low Interest,402.9687193542343,22,False
+FSCS,Chi-squared test,PHQ2,Feeling Down,1942.0209883064404,4,True
+FSCS,Chi-squared test,PHQ3,Sleep Problems,1650.8921015328124,9,True
+FSCS,Chi-squared test,PHQ4,Low Energy,1531.256764805111,12,True
+FSCS,Chi-squared test,PHQ5,Appetite Change,1519.8976620127064,14,True
+FSCS,Chi-squared test,PHQ6,Low Self-Worth,2066.4482750276024,2,True
+FSCS,Chi-squared test,PHQ7,Poor Concentration,1729.403999384004,8,True
+FSCS,Chi-squared test,PHQ8,Psychomotor Change,1506.622196825427,15,True
+FSCS,Chi-squared test,PHQ9,Self-Harm Thoughts,1572.570720100711,11,True
+ETC,Extra Trees importance,PSS1,Academic Upset,0.01781962052813068,19,False
+ETC,Extra Trees importance,PSS2,Lost Control,0.02686312368724675,14,True
+ETC,Extra Trees importance,PSS3,Academic Nervousness,0.02391889448683998,15,True
+ETC,Extra Trees importance,PSS4,Cannot Cope,0.018410999958054258,18,False
+ETC,Extra Trees importance,PSS5,Handling Confidence,0.010377667692013454,24,False
+ETC,Extra Trees importance,PSS6,Going Well,0.011355245775600608,23,False
+ETC,Extra Trees importance,PSS7,Irritation Control,0.009488992168175494,25,False
+ETC,Extra Trees importance,PSS8,Top Performance,0.011375074809736827,22,False
+ETC,Extra Trees importance,PSS9,Grade Anger,0.013769743750382063,21,False
+ETC,Extra Trees importance,PSS10,Mounting Difficulties,0.03256819328130219,12,True
+ETC,Extra Trees importance,GAD1,Feeling Anxious,0.07058468519484405,5,True
+ETC,Extra Trees importance,GAD2,Uncontrollable Worry,0.03490141845645181,11,True
+ETC,Extra Trees importance,GAD3,Trouble Relaxing,0.042812720625885814,10,True
+ETC,Extra Trees importance,GAD4,Easily Irritated,0.10574666066671412,1,True
+ETC,Extra Trees importance,GAD5,Excessive Worry,0.06949250435174285,6,True
+ETC,Extra Trees importance,GAD6,Restlessness,0.051460506723964086,9,True
+ETC,Extra Trees importance,GAD7,Feeling Afraid,0.07539257108700816,4,True
+ETC,Extra Trees importance,PHQ1,Low Interest,0.008943172439590514,26,False
+ETC,Extra Trees importance,PHQ2,Feeling Down,0.07578692049145525,3,True
+ETC,Extra Trees importance,PHQ3,Sleep Problems,0.030206299606394767,13,True
+ETC,Extra Trees importance,PHQ4,Low Energy,0.057347002132335775,8,True
+ETC,Extra Trees importance,PHQ5,Appetite Change,0.01919122222451788,17,False
+ETC,Extra Trees importance,PHQ6,Low Self-Worth,0.08616977620768482,2,True
+ETC,Extra Trees importance,PHQ7,Poor Concentration,0.05747285007599094,7,True
+ETC,Extra Trees importance,PHQ8,Psychomotor Change,0.02258064722543636,16,False
+ETC,Extra Trees importance,PHQ9,Self-Harm Thoughts,0.0159634863525006,20,False
+PC,Pearson correlation,PSS1,Academic Upset,0.7130733836215718,19,False
+PC,Pearson correlation,PSS2,Lost Control,0.7499940387464226,14,True
+PC,Pearson correlation,PSS3,Academic Nervousness,0.7623628130233064,12,True
+PC,Pearson correlation,PSS4,Cannot Cope,0.717178576034907,17,False
+PC,Pearson correlation,PSS5,Handling Confidence,0.022864102237466665,26,False
+PC,Pearson correlation,PSS6,Going Well,0.08385754263100206,24,False
+PC,Pearson correlation,PSS7,Irritation Control,0.023353346775190402,25,False
+PC,Pearson correlation,PSS8,Top Performance,0.16871473772355533,23,False
+PC,Pearson correlation,PSS9,Grade Anger,0.6963053714720223,20,False
+PC,Pearson correlation,PSS10,Mounting Difficulties,0.7529440421785276,13,True
+PC,Pearson correlation,GAD1,Feeling Anxious,0.8556861613132599,2,True
+PC,Pearson correlation,GAD2,Uncontrollable Worry,0.7422983278831911,15,True
+PC,Pearson correlation,GAD3,Trouble Relaxing,0.7834617035104773,10,True
+PC,Pearson correlation,GAD4,Easily Irritated,0.8570702750302894,1,True
+PC,Pearson correlation,GAD5,Excessive Worry,0.8521397742525926,3,True
+PC,Pearson correlation,GAD6,Restlessness,0.8156856763822518,7,True
+PC,Pearson correlation,GAD7,Feeling Afraid,0.8331532845384709,6,True
+PC,Pearson correlation,PHQ1,Low Interest,0.40635100869041557,22,False
+PC,Pearson correlation,PHQ2,Feeling Down,0.8432551997965707,4,True
+PC,Pearson correlation,PHQ3,Sleep Problems,0.762404538013831,11,True
+PC,Pearson correlation,PHQ4,Low Energy,0.8014060236766485,8,True
+PC,Pearson correlation,PHQ5,Appetite Change,0.7195597181557761,16,False
+PC,Pearson correlation,PHQ6,Low Self-Worth,0.8347163476925435,5,True
+PC,Pearson correlation,PHQ7,Poor Concentration,0.7861200114729069,9,True
+PC,Pearson correlation,PHQ8,Psychomotor Change,0.7166608155361102,18,False
+PC,Pearson correlation,PHQ9,Self-Harm Thoughts,0.6345435117882101,21,False
+MI,Mutual information (classification),PSS1,Academic Upset,0.4448655723535875,19,False
+MI,Mutual information (classification),PSS2,Lost Control,0.46953345413953396,17,False
+MI,Mutual information (classification),PSS3,Academic Nervousness,0.4948615959982563,13,True
+MI,Mutual information (classification),PSS4,Cannot Cope,0.4781224530043613,15,True
+MI,Mutual information (classification),PSS5,Handling Confidence,0.220501037375624,23,False
+MI,Mutual information (classification),PSS6,Going Well,0.20824569330645804,24,False
+MI,Mutual information (classification),PSS7,Irritation Control,0.1935425153027892,25,False
+MI,Mutual information (classification),PSS8,Top Performance,0.17258931583660386,26,False
+MI,Mutual information (classification),PSS9,Grade Anger,0.4063863572433102,20,False
+MI,Mutual information (classification),PSS10,Mounting Difficulties,0.47869893399200514,14,True
+MI,Mutual information (classification),GAD1,Feeling Anxious,0.6442951593626269,2,True
+MI,Mutual information (classification),GAD2,Uncontrollable Worry,0.517165966957762,11,True
+MI,Mutual information (classification),GAD3,Trouble Relaxing,0.5426042733014849,9,True
+MI,Mutual information (classification),GAD4,Easily Irritated,0.6518858507795777,1,True
+MI,Mutual information (classification),GAD5,Excessive Worry,0.6372256962722052,3,True
+MI,Mutual information (classification),GAD6,Restlessness,0.6015588592742924,5,True
+MI,Mutual information (classification),GAD7,Feeling Afraid,0.5865480964988405,7,True
+MI,Mutual information (classification),PHQ1,Low Interest,0.29836185014507755,22,False
+MI,Mutual information (classification),PHQ2,Feeling Down,0.5908545981364297,6,True
+MI,Mutual information (classification),PHQ3,Sleep Problems,0.4959782318610815,12,True
+MI,Mutual information (classification),PHQ4,Low Energy,0.556316660236102,8,True
+MI,Mutual information (classification),PHQ5,Appetite Change,0.470888499157627,16,False
+MI,Mutual information (classification),PHQ6,Low Self-Worth,0.6138281569381574,4,True
+MI,Mutual information (classification),PHQ7,Poor Concentration,0.5351431819531438,10,True
+MI,Mutual information (classification),PHQ8,Psychomotor Change,0.44679097422625236,18,False
+MI,Mutual information (classification),PHQ9,Self-Harm Thoughts,0.34256791239733575,21,False
+MIR,Mutual information (regression),PSS1,Academic Upset,0.4229764852783795,19,False
+MIR,Mutual information (regression),PSS2,Lost Control,0.49052320694497986,15,True
+MIR,Mutual information (regression),PSS3,Academic Nervousness,0.49979013419691665,13,True
+MIR,Mutual information (regression),PSS4,Cannot Cope,0.47012854111313107,17,False
+MIR,Mutual information (regression),PSS5,Handling Confidence,0.2077265895006457,23,False
+MIR,Mutual information (regression),PSS6,Going Well,0.20014566025632785,24,False
+MIR,Mutual information (regression),PSS7,Irritation Control,0.1963153332710572,25,False
+MIR,Mutual information (regression),PSS8,Top Performance,0.17117920426224575,26,False
+MIR,Mutual information (regression),PSS9,Grade Anger,0.4230574084621139,18,False
+MIR,Mutual information (regression),PSS10,Mounting Difficulties,0.4951768239565135,14,True
+MIR,Mutual information (regression),GAD1,Feeling Anxious,0.6545333057102534,2,True
+MIR,Mutual information (regression),GAD2,Uncontrollable Worry,0.5295508270040292,11,True
+MIR,Mutual information (regression),GAD3,Trouble Relaxing,0.5601767592998446,9,True
+MIR,Mutual information (regression),GAD4,Easily Irritated,0.6824192797925495,1,True
+MIR,Mutual information (regression),GAD5,Excessive Worry,0.6101066212711936,4,True
+MIR,Mutual information (regression),GAD6,Restlessness,0.5728878775617945,8,True
+MIR,Mutual information (regression),GAD7,Feeling Afraid,0.5784783301572505,6,True
+MIR,Mutual information (regression),PHQ1,Low Interest,0.27461212465979656,22,False
+MIR,Mutual information (regression),PHQ2,Feeling Down,0.5966720160685117,5,True
+MIR,Mutual information (regression),PHQ3,Sleep Problems,0.5018968249732749,12,True
+MIR,Mutual information (regression),PHQ4,Low Energy,0.5745338622510952,7,True
+MIR,Mutual information (regression),PHQ5,Appetite Change,0.481571399006004,16,False
+MIR,Mutual information (regression),PHQ6,Low Self-Worth,0.6172062119111406,3,True
+MIR,Mutual information (regression),PHQ7,Poor Concentration,0.5599599751160529,10,True
+MIR,Mutual information (regression),PHQ8,Psychomotor Change,0.4220733378074879,20,False
+MIR,Mutual information (regression),PHQ9,Self-Harm Thoughts,0.3502553964785804,21,False
+VT,Highest variance,PSS1,Academic Upset,1.7063241839457872,6,True
+VT,Highest variance,PSS2,Lost Control,1.7409408293417954,5,True
+VT,Highest variance,PSS3,Academic Nervousness,1.8489443866897572,2,True
+VT,Highest variance,PSS4,Cannot Cope,1.854593638731284,1,True
+VT,Highest variance,PSS5,Handling Confidence,1.4880448188504398,8,True
+VT,Highest variance,PSS6,Going Well,1.39561988232443,12,True
+VT,Highest variance,PSS7,Irritation Control,1.2749141085499833,23,False
+VT,Highest variance,PSS8,Top Performance,1.4167323406745636,10,True
+VT,Highest variance,PSS9,Grade Anger,1.7856786567978535,4,True
+VT,Highest variance,PSS10,Mounting Difficulties,1.8083420353419177,3,True
+VT,Highest variance,GAD1,Feeling Anxious,1.2762987518138609,22,False
+VT,Highest variance,GAD2,Uncontrollable Worry,1.2981046695221496,20,False
+VT,Highest variance,GAD3,Trouble Relaxing,1.3097645195269525,19,False
+VT,Highest variance,GAD4,Easily Irritated,1.327934581545225,17,False
+VT,Highest variance,GAD5,Excessive Worry,1.3574760471763097,14,True
+VT,Highest variance,GAD6,Restlessness,1.3450281388468128,16,False
+VT,Highest variance,GAD7,Feeling Afraid,1.447978174001454,9,True
+VT,Highest variance,PHQ1,Low Interest,1.0715142245000142,26,False
+VT,Highest variance,PHQ2,Feeling Down,1.3990505137579627,11,True
+VT,Highest variance,PHQ3,Sleep Problems,1.3523988354376302,15,True
+VT,Highest variance,PHQ4,Low Energy,1.3615848018288597,13,True
+VT,Highest variance,PHQ5,Appetite Change,1.2697606004299553,24,False
+VT,Highest variance,PHQ6,Low Self-Worth,1.4924904466334603,7,True
+VT,Highest variance,PHQ7,Poor Concentration,1.3165895959768923,18,False
+VT,Highest variance,PHQ8,Psychomotor Change,1.2007875420704672,25,False
+VT,Highest variance,PHQ9,Self-Harm Thoughts,1.2860998354969677,21,False
