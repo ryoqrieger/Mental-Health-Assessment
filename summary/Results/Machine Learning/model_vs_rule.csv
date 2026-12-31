@@ -1,0 +1,9 @@
+Feature_Method,Model,Approach,CV_F1_Macro_Mean_best_model,CV_F1_Macro_Mean_rule,Model_minus_Rule
+rfe,LGBM,nominal,0.885,0.8648,0.0202
+skb,LGBM,nominal,0.8829,0.8749,0.008
+fscs,XGB,ordinal,0.8707,,
+etc,RF,nominal,0.8862,0.8687,0.0175
+pc,LGBM,nominal,0.8829,0.8749,0.008
+mi,RF,ordinal,0.8834,0.873,0.0104
+mir,XGB,nominal,0.8725,0.8681,0.0044
+vt,LGBM,nominal,0.8494,0.8573,-0.0079
