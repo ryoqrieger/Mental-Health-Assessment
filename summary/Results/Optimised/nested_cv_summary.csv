@@ -1,0 +1,6 @@
+Configuration,Nested_F1_Macro,Std,Default_F1_Macro,Rule_F1_Macro,Minus_Rule,CI95_Low,CI95_High,Safe_F1_Macro
+"RF + RFE (bayes, nominal)",0.8822,0.0275,0.8761,0.8651,0.0172,-0.018,0.0523,0.8766
+"XGB + ETC (bayes, nominal)",0.872,0.0249,0.8811,0.8651,0.0069,-0.0279,0.0418,0.8642
+"SVM + ETC (random, ordinal)",0.871,0.0277,0.8587,0.8651,0.0059,-0.0251,0.0369,0.8677
+"LGBM + RFE (random, nominal)",0.859,0.0304,0.8729,0.8651,-0.0061,-0.0469,0.0348,0.8582
+"GB + RFE (random, ordinal)",0.859,0.0324,0.8656,0.8651,-0.0061,-0.0518,0.0397,0.8505

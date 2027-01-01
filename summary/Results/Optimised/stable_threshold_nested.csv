@@ -1,0 +1,11 @@
+Configuration,Version,Called_Stable,Correct,Wrong_Stable_Calls,Precision,Recall
+"RF + RFE (bayes, nominal)",tuned,244,207,37,0.8484,0.7753
+"RF + RFE (bayes, nominal)",safe,216,192,24,0.8889,0.7191
+"LGBM + RFE (random, nominal)",tuned,267,206,61,0.7715,0.7715
+"LGBM + RFE (random, nominal)",safe,209,183,26,0.8756,0.6854
+"XGB + ETC (bayes, nominal)",tuned,253,206,47,0.8142,0.7715
+"XGB + ETC (bayes, nominal)",safe,218,187,31,0.8578,0.7004
+"SVM + ETC (random, ordinal)",tuned,318,227,91,0.7138,0.8502
+"SVM + ETC (random, ordinal)",safe,206,181,25,0.8786,0.6779
+"GB + RFE (random, ordinal)",tuned,259,202,57,0.7799,0.7566
+"GB + RFE (random, ordinal)",safe,202,174,28,0.8614,0.6517

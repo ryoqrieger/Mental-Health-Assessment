@@ -1,0 +1,11 @@
+Configuration,Version,Threshold,Target_Reached_On_Training,Called_Stable,Wrong_Stable_Calls,Precision,Recall,F1_Macro
+"RF + RFE (bayes, nominal)",usual,,True,23,8,0.6522,0.6522,0.8343
+"RF + RFE (bayes, nominal)",safe,0.53,True,21,7,0.6667,0.6087,0.8291
+"LGBM + RFE (random, nominal)",usual,,True,21,7,0.6667,0.6087,0.8291
+"LGBM + RFE (random, nominal)",safe,0.89,True,18,6,0.6667,0.5217,0.8116
+"XGB + ETC (bayes, nominal)",usual,,True,24,8,0.6667,0.6957,0.8481
+"XGB + ETC (bayes, nominal)",safe,0.5,True,24,8,0.6667,0.6957,0.8481
+"SVM + ETC (random, ordinal)",usual,,True,33,13,0.6061,0.8696,0.8525
+"SVM + ETC (random, ordinal)",safe,0.93,True,17,5,0.7059,0.5217,0.8153
+"GB + RFE (random, ordinal)",usual,,True,22,7,0.6818,0.6522,0.8416
+"GB + RFE (random, ordinal)",safe,0.9,True,13,4,0.6923,0.3913,0.7844

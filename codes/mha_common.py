@@ -162,3 +162,29 @@ def compute_metrics(y_true, y_pred, y_proba=None):
     if y_proba is not None:
         out['AUC_Macro_OvR'] = roc_auc_score(y_true, y_proba, multi_class='ovr', average='macro', labels=labels)
     return {k: (v if isinstance(v, int) else round(float(v), 4)) for k, v in out.items()}
+
+
+def predict_with_stable_threshold(proba, threshold):
+    """Say Stable only when P(Stable) reaches the threshold; otherwise the likelier of the other two."""
+    proba = np.asarray(proba, dtype=float)
+    return np.where(proba[:, 0] >= threshold, 0, 1 + proba[:, 1:].argmax(axis=1))
+
+
+def choose_stable_threshold(y_true, proba, target_precision=0.90):
+    """Smallest threshold (0.50 to 0.99) at which `target_precision` of the Stable calls are right.
+
+    Returns (threshold, reached). If no threshold reaches the target, the one with the highest
+    precision is returned and reached is False. Use out-of-fold probabilities only.
+    """
+    y_true, proba = np.asarray(y_true), np.asarray(proba, dtype=float)
+    best_t, best_precision = 0.50, -1.0
+    for t in np.round(np.arange(0.50, 0.995, 0.01), 2):
+        called = predict_with_stable_threshold(proba, t) == 0
+        if not called.any():
+            continue
+        precision = (y_true[called] == 0).mean()
+        if precision >= target_precision:
+            return float(t), True
+        if precision > best_precision:
+            best_t, best_precision = float(t), precision
+    return best_t, False
